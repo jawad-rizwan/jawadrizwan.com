@@ -6,12 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Blog | Jawad Rizwan</title>
     <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=1.4">
+    <link rel="stylesheet" href="style.css?v=2.0">
     <link rel="icon" type="image/x-icon" href="favicon.ico" />
   </head>
 
-  <body>
-    <body style="font-family: 'Share Tech Mono', monospace;"></body>
+  <body style="font-family: 'Share Tech Mono', monospace;">
     <nav>
       <div class="container">
         <div class="logo">Jawad Rizwan</div>
@@ -26,8 +25,90 @@
 
     <main class="container">
       <h1>Blog</h1>
-      <p>This page is under construction! 👷🏗️🚧</p>
-      <p>Stay tuned...</p>
+      <p class="blog-intro">Welcome to my blog! Here I share thoughts on aerospace engineering, technology, and my adventures with Raspberry Pi projects.</p>
+      
+      <div class="blog-grid">
+        <article class="blog-post">
+          <div class="blog-header">
+            <h2><a href="#post1">Building My Personal Website on a Raspberry Pi</a></h2>
+            <div class="blog-meta">
+              <span class="date">January 15, 2025</span>
+              <span class="tag">Tech</span>
+              <span class="tag">Raspberry Pi</span>
+            </div>
+          </div>
+          <p class="blog-excerpt">
+            Documenting my journey of setting up Apache2 web server on a Raspberry Pi 4, configuring Git for version control, 
+            and the challenges I faced while making it accessible from the internet. A great learning experience in Linux system administration!
+          </p>
+          <a href="#post1" class="read-more">Read More →</a>
+        </article>
+
+        <article class="blog-post">
+          <div class="blog-header">
+            <h2><a href="#post2">Aerospace Engineering at TMU: First Semester Reflections</a></h2>
+            <div class="blog-meta">
+              <span class="date">December 20, 2024</span>
+              <span class="tag">Education</span>
+              <span class="tag">Aerospace</span>
+            </div>
+          </div>
+          <p class="blog-excerpt">
+            My thoughts on starting my aerospace engineering journey at Toronto Metropolitan University. 
+            From calculus to physics, and discovering the fascinating world of aircraft design principles.
+          </p>
+          <a href="#post2" class="read-more">Read More →</a>
+        </article>
+
+        <article class="blog-post">
+          <div class="blog-header">
+            <h2><a href="#post3">Planespotting Adventures: YYZ Edition</a></h2>
+            <div class="blog-meta">
+              <span class="date">November 8, 2024</span>
+              <span class="tag">Aviation</span>
+              <span class="tag">Photography</span>
+            </div>
+          </div>
+          <p class="blog-excerpt">
+            A collection of my favorite aircraft photos from Toronto Pearson International Airport. 
+            Featuring everything from Air Canada's new livery to some rare international visitors.
+          </p>
+          <a href="#post3" class="read-more">Read More →</a>
+        </article>
+
+        <article class="blog-post coming-soon">
+          <div class="blog-header">
+            <h2>Learning French: A Canadian Student's Journey</h2>
+            <div class="blog-meta">
+              <span class="date">Coming Soon</span>
+              <span class="tag">Language</span>
+              <span class="tag">Personal</span>
+            </div>
+          </div>
+          <p class="blog-excerpt">
+            My experience learning French as a university student in Toronto. Tips, challenges, 
+            and resources that have helped me along the way.
+          </p>
+          <span class="coming-soon-badge">Coming Soon</span>
+        </article>
+      </div>
+
+      <div class="blog-sidebar">
+        <h3>Categories</h3>
+        <ul class="category-list">
+          <li><a href="#tech">Tech & Programming</a> <span>(2)</span></li>
+          <li><a href="#aerospace">Aerospace Engineering</a> <span>(1)</span></li>
+          <li><a href="#aviation">Aviation</a> <span>(1)</span></li>
+          <li><a href="#personal">Personal</a> <span>(1)</span></li>
+        </ul>
+
+        <h3>Recent Posts</h3>
+        <ul class="recent-posts">
+          <li><a href="#post1">Building My Personal Website on a Raspberry Pi</a></li>
+          <li><a href="#post2">Aerospace Engineering at TMU: First Semester</a></li>
+          <li><a href="#post3">Planespotting Adventures: YYZ Edition</a></li>
+        </ul>
+      </div>
     </main>
 
   </body>

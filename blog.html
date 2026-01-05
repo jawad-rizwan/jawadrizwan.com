@@ -1,38 +1,178 @@
 <!DOCTYPE html>
 <html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog | Jawad Rizwan</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Animated Background -->
+  <div class="stars-container">
+    <div class="stars stars-layer-1"></div>
+    <div class="stars stars-layer-2"></div>
+    <div class="stars stars-layer-3"></div>
+  </div>
+  <div class="grid-overlay"></div>
 
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Blog | Jawad Rizwan</title>
-    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=2.0">
-    <link rel="icon" type="image/x-icon" href="favicon.ico" />
-  </head>
-
-  <body style="font-family: 'Share Tech Mono', monospace;">
-    <nav>
-      <div class="container">
-        <div class="logo">Jawad Rizwan</div>
-        <ul class="nav-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About Me</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="blog.html">Blog</a></li>
-        </ul>
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">JAWAD RIZWAN</a>
+      <div class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
       </div>
-    </nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="blog.html" class="active">Blog</a></li>
+      </ul>
+    </div>
+  </nav>
 
-    <main class="container">
-      <h1>Blog</h1>
-      <div style="padding: 2em; text-align: center; background: #f8f8f8; border-radius: 8px; margin-top: 2em;">
-        <h2 style="color: #888;">Blog is temporarily unavailable</h2>
-        <p style="color: #aaa;">The blog section is currently hidden. Please check back soon for updates!</p>
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="page-header-content">
+      <h1>The <span class="text-gradient">Blog</span></h1>
+      <p>Thoughts on aerospace engineering, aviation, and technology</p>
+    </div>
+  </section>
+
+  <!-- Blog Content -->
+  <section class="section">
+    <div class="container">
+      <div class="blog-unavailable">
+        <i class="fas fa-satellite-dish" style="font-size: 4rem; color: var(--accent-primary); margin-bottom: 30px; display: block;"></i>
+        <h2>Transmission Pending</h2>
+        <p>
+          The blog section is currently under construction. New articles about aerospace engineering,
+          technology projects, and my learning journey will be launching soon.
+        </p>
+        <p style="margin-top: 20px; color: var(--text-muted);">
+          Check back soon for updates!
+        </p>
+        <a href="index.html" class="btn btn-primary" style="margin-top: 30px;">
+          <i class="fas fa-home"></i> Return Home
+        </a>
       </div>
-      <!--
-      ...existing code...
-      -->
-    </main>
+    </div>
+  </section>
 
-  </body>
+  <!-- What to Expect Section -->
+  <section class="section" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Coming Soon</span>
+        <h2 class="section-title">What to <span class="text-gradient">Expect</span></h2>
+        <p class="section-subtitle">
+          Topics I'll be writing about
+        </p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h4><i class="fas fa-plane"></i> Aerospace</h4>
+          <div class="skill-list">
+            <span class="skill-tag">Flight Mechanics</span>
+            <span class="skill-tag">Aircraft Design</span>
+            <span class="skill-tag">Propulsion</span>
+            <span class="skill-tag">Industry Insights</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h4><i class="fas fa-laptop-code"></i> Technology</h4>
+          <div class="skill-list">
+            <span class="skill-tag">Self-Hosting</span>
+            <span class="skill-tag">Raspberry Pi</span>
+            <span class="skill-tag">Linux</span>
+            <span class="skill-tag">Web Development</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h4><i class="fas fa-graduation-cap"></i> Engineering</h4>
+          <div class="skill-list">
+            <span class="skill-tag">Engineering Projects</span>
+            <span class="skill-tag">Technical Tutorials</span>
+            <span class="skill-tag">Problem Solving</span>
+            <span class="skill-tag">Career</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stay Connected -->
+  <section class="section">
+    <div class="container text-center">
+      <div class="section-header">
+        <span class="section-label">Stay Updated</span>
+        <h2 class="section-title">Connect With <span class="text-gradient">Me</span></h2>
+        <p class="section-subtitle">
+          Follow me on social media to stay updated on new content
+        </p>
+      </div>
+
+      <div class="social-links" style="justify-content: center;">
+        <a href="https://www.linkedin.com/in/jawadrizwan" target="_blank" class="social-link" title="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="https://github.com/jawad-rizwan" target="_blank" class="social-link" title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.instagram.com/jawadrizwan" target="_blank" class="social-link" title="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://www.facebook.com/jawadrizwan117" target="_blank" class="social-link" title="Facebook">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2025 Jawad Rizwan. All rights reserved.</p>
+        <p>Aerospace Engineering Student | Toronto Metropolitan University</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', () => {
+      menuToggle.classList.toggle('active');
+      navLinks.classList.toggle('active');
+    });
+
+    // Close menu when clicking a link
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        menuToggle.classList.remove('active');
+        navLinks.classList.remove('active');
+      });
+    });
+  </script>
+</body>
 </html>

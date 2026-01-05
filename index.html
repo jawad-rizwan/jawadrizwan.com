@@ -1,53 +1,260 @@
 <!DOCTYPE html>
 <html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jawad Rizwan | Aerospace Engineer</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Animated Background -->
+  <div class="stars-container">
+    <div class="stars stars-layer-1"></div>
+    <div class="stars stars-layer-2"></div>
+    <div class="stars stars-layer-3"></div>
+  </div>
+  <div class="grid-overlay"></div>
 
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Home | Jawad Rizwan</title>
-    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=1.28">
-    <link rel="icon" type="image/x-icon" href="favicon.ico" />
-  </head>
-
-  <body style="font-family: 'Share Tech Mono', monospace;">
-
-    <nav>
-      <div class="container">
-        <div class="logo">Jawad Rizwan</div>
-        <ul class="nav-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About Me</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="blog.html">Blog</a></li>
-        </ul>
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">JAWAD RIZWAN</a>
+      <div class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
       </div>
-    </nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul>
+    </div>
+  </nav>
 
-    <main class="container">
-      <h1>Welcome to My Website!</h1>
-      <p>Hello! This is my personal website, which is hosted on a Raspberry Pi using Apache2 and Git for version control. 
-        Use the menu to learn more about me, explore my projects or check out my blog. 
-        Thanks for stopping by! 😄
+  <!-- Hero Section -->
+  <section class="hero">
+    <!-- Floating aerospace elements -->
+    <div class="floating-element aircraft"><i class="fas fa-plane"></i></div>
+    <div class="floating-element rocket"><i class="fas fa-rocket"></i></div>
+    <div class="floating-element satellite"><i class="fas fa-satellite"></i></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span>Aerospace Engineering Student</span>
+      </div>
+
+      <h1 class="hero-title">
+        Engineering the<br>
+        <span class="gradient-text">Future of Flight</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Toronto Metropolitan University
       </p>
-      
-      <div class="quick-links">
-        <a href="about.html" class="quick-link">
-          <span class="link-icon">👨‍🎓</span>
-          <span class="link-text">About Me</span>
+
+      <p class="hero-description">
+        Passionate about aviation, propulsion systems, and pushing the boundaries of aerospace technology.
+        Currently pursuing my degree while building innovative projects that bridge the gap between
+        theoretical knowledge and practical application.
+      </p>
+
+      <div class="hero-cta">
+        <a href="projects.html" class="btn btn-primary">
+          <i class="fas fa-rocket"></i>
+          View Projects
         </a>
-        <a href="projects.html" class="quick-link">
-          <span class="link-icon">🚀</span>
-          <span class="link-text">Projects</span>
-        </a>
-        <a href="blog.html" class="quick-link">
-          <span class="link-icon">📝</span>
-          <span class="link-text">Blog</span>
+        <a href="about.html" class="btn btn-secondary">
+          <i class="fas fa-user-astronaut"></i>
+          About Me
         </a>
       </div>
-    
-      <img src="homepage-photo.jpg" alt="Photo of Me" class="homepage-photo" />
-    </main>
+    </div>
 
-  </body>
+    <div class="scroll-indicator">
+      <div class="mouse"></div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- Quick Stats Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What I Do</span>
+        <h2 class="section-title">Areas of <span class="text-gradient">Expertise</span></h2>
+        <p class="section-subtitle">
+          Combining academic excellence with hands-on experience in aerospace and software development
+        </p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h4><i class="fas fa-plane-departure"></i> Aerospace Engineering</h4>
+          <div class="skill-list">
+            <span class="skill-tag">Aerodynamics</span>
+            <span class="skill-tag">Propulsion</span>
+            <span class="skill-tag">Flight Mechanics</span>
+            <span class="skill-tag">Structural Analysis</span>
+            <span class="skill-tag">Aircraft Design</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h4><i class="fas fa-code"></i> Software Development</h4>
+          <div class="skill-list">
+            <span class="skill-tag">HTML/CSS</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">Linux</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h4><i class="fas fa-server"></i> Infrastructure</h4>
+          <div class="skill-list">
+            <span class="skill-tag">Raspberry Pi</span>
+            <span class="skill-tag">Apache2</span>
+            <span class="skill-tag">Self-Hosting</span>
+            <span class="skill-tag">System Admin</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Project -->
+  <section class="section" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Featured Project</span>
+        <h2 class="section-title">Latest <span class="text-gradient">Work</span></h2>
+      </div>
+
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-image">
+            <i class="fas fa-globe"></i>
+          </div>
+          <div class="project-content">
+            <span class="project-status in-progress">In Progress</span>
+            <h3>Personal Portfolio Website</h3>
+            <p>
+              Self-hosted personal website running on a Raspberry Pi with Apache2.
+              Built with modern HTML/CSS and managed with Git for version control.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">Apache2</span>
+              <span class="tech-tag">Raspberry Pi</span>
+              <span class="tech-tag">Git</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/jawad-rizwan/jawadrizwan.com" target="_blank">
+                <i class="fab fa-github"></i> View on GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-4">
+        <a href="projects.html" class="btn btn-secondary">
+          View All Projects <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Connect Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Get In Touch</span>
+        <h2 class="section-title">Let's <span class="text-gradient">Connect</span></h2>
+        <p class="section-subtitle">
+          Interested in aerospace engineering, technology, or just want to chat?
+          Find me on social media or reach out directly.
+        </p>
+      </div>
+
+      <div class="social-links" style="justify-content: center;">
+        <a href="https://www.linkedin.com/in/jawadrizwan" target="_blank" class="social-link" title="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="https://github.com/jawad-rizwan" target="_blank" class="social-link" title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.instagram.com/jawadrizwan" target="_blank" class="social-link" title="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://www.facebook.com/jawadrizwan117" target="_blank" class="social-link" title="Facebook">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2025 Jawad Rizwan. All rights reserved.</p>
+        <p>Aerospace Engineering Student | Toronto Metropolitan University</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', () => {
+      menuToggle.classList.toggle('active');
+      navLinks.classList.toggle('active');
+    });
+
+    // Close menu when clicking a link
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        menuToggle.classList.remove('active');
+        navLinks.classList.remove('active');
+      });
+    });
+
+    // Scroll animations
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.animate-on-scroll').forEach(el => {
+      observer.observe(el);
+    });
+  </script>
+</body>
 </html>

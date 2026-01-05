@@ -1,75 +1,218 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>About Me | Jawad Rizwan</title>
-    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=1.10">
-    <link rel="icon" type="image/x-icon" href="favicon.ico" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  </head>
-  <body>
-    <body style="font-family: 'Share Tech Mono', monospace;"></body>
-    <nav>
-      <div class="container">
-        <div class="logo">Jawad Rizwan</div>
-        <ul class="nav-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About Me</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="blog.html">Blog</a></li>
-        </ul>
-      </div>
-    </nav>
-
-  <main class="container">
-    <h1 style="text-align: center; margin-bottom: 30px; color: #003366;">About Me</h1>
-
-    <div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 20px; max-width: 900px; margin: auto;">
-      
-  <!-- Left side: Photo + Links -->
-  <div style="display: flex; flex-direction: column; align-items: center;">
-    <img src="Rizwan_Jawad_Headshot.png" alt="Professional Photo of Me" 
-        style="width: 375px; border-radius: 12px; box-shadow: 0 0 8px rgba(0,0,0,0.1);" />
-
-    <!-- Social Icons -->
-    <div style="margin-top: 15px; font-size: 1.8em; display: flex; gap: 25px; justify-content: center;">
-      <a href="https://www.instagram.com/jawadrizwan" target="_blank"
-        style="color: #E1306C; text-decoration: none; outline: none;">
-        <i class="fab fa-instagram"></i>
-      </a>
-      
-      <a href="https://www.facebook.com/jawadrizwan117" target="_blank"
-        style="color: #1877f2; text-decoration: none; outline: none;">
-        <i class="fab fa-facebook"></i>
-      </a>
-
-      <a href="https://www.linkedin.com/in/jawadrizwan" target="_blank"
-        style="color: #0072b1; text-decoration: none; outline: none;">
-        <i class="fab fa-linkedin"></i>
-      </a>
-
-      <a href="https://github.com/jawad-rizwan" target="_blank"
-        style="color: #333; text-decoration: none; outline: none;">
-        <i class="fab fa-github"></i>
-      </a>
-    </div>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Jawad Rizwan</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Animated Background -->
+  <div class="stars-container">
+    <div class="stars stars-layer-1"></div>
+    <div class="stars stars-layer-2"></div>
+    <div class="stars stars-layer-3"></div>
   </div>
+  <div class="grid-overlay"></div>
 
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">JAWAD RIZWAN</a>
+      <div class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul>
+    </div>
+  </nav>
 
-      <!-- Right side: Text -->
-      <div style="flex: 1; min-width: 250px;">
-        <p style="font-size: 1.1em; line-height: 1.6;">
-          Hello! My name is Jawad Rizwan, and I’m an Aerospace Engineering student at Toronto Metropolitan University in Toronto, Canada. 
-          I’m passionate about aviation, engineering, and technology. I enjoy working on Raspberry Pi projects (like this website!) and 
-          learning more about computer software and hardware. In my free time, I like reading about history, planespotting, learning French and 
-          playing video games. Feel free to check out my social media profiles below.
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="page-header-content">
+      <h1>About <span class="text-gradient">Me</span></h1>
+      <p>Aerospace engineering student with a passion for aviation, technology, and innovation</p>
+    </div>
+  </section>
+
+  <!-- About Content -->
+  <section class="section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image">
+          <img src="Rizwan_Jawad_Headshot.png" alt="Jawad Rizwan - Aerospace Engineer">
+        </div>
+        <div class="about-content">
+          <h3>Hello, I'm Jawad</h3>
+          <p>
+            I'm an Aerospace Engineering student at Toronto Metropolitan University in Toronto, Canada.
+            My journey in aerospace began with a childhood fascination with flight, and it has evolved into
+            a deep passion for understanding the science and engineering behind aviation.
+          </p>
+          <p>
+            Beyond my studies, I'm deeply interested in technology and software development. I enjoy working
+            on Raspberry Pi projects (like this very website!) and continuously learning about computer
+            software and hardware systems.
+          </p>
+          <p>
+            When I'm not studying or coding, you'll find me planespotting at airports, tinkering with Linux systems,
+            or exploring the latest in aviation technology. I believe in continuous learning and pushing the boundaries of what's possible.
+          </p>
+
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/jawadrizwan" target="_blank" class="social-link" title="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/jawad-rizwan" target="_blank" class="social-link" title="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.instagram.com/jawadrizwan" target="_blank" class="social-link" title="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/jawadrizwan117" target="_blank" class="social-link" title="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education & Interests -->
+  <section class="section" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Background</span>
+        <h2 class="section-title">Education & <span class="text-gradient">Interests</span></h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h4><i class="fas fa-graduation-cap"></i> Education</h4>
+          <div class="skill-list">
+            <span class="skill-tag">Aerospace Engineering</span>
+            <span class="skill-tag">Toronto Metropolitan University</span>
+            <span class="skill-tag">Toronto, Canada</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h4><i class="fas fa-plane"></i> Aviation Interests</h4>
+          <div class="skill-list">
+            <span class="skill-tag">Planespotting</span>
+            <span class="skill-tag">Flight Simulation</span>
+            <span class="skill-tag">Aviation History</span>
+            <span class="skill-tag">Aircraft Design</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h4><i class="fas fa-heart"></i> Hobbies</h4>
+          <div class="skill-list">
+            <span class="skill-tag">Linux</span>
+            <span class="skill-tag">Self-Hosting</span>
+            <span class="skill-tag">Raspberry Pi</span>
+            <span class="skill-tag">Technology</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Skills -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Capabilities</span>
+        <h2 class="section-title">Technical <span class="text-gradient">Skills</span></h2>
+        <p class="section-subtitle">
+          A blend of aerospace engineering knowledge and software development expertise
         </p>
       </div>
 
-    </div>
-  </main>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h4><i class="fas fa-rocket"></i> Aerospace</h4>
+          <div class="skill-list">
+            <span class="skill-tag">Aerodynamics</span>
+            <span class="skill-tag">Propulsion Systems</span>
+            <span class="skill-tag">Flight Mechanics</span>
+            <span class="skill-tag">Structural Analysis</span>
+            <span class="skill-tag">Thermodynamics</span>
+            <span class="skill-tag">Fluid Dynamics</span>
+          </div>
+        </div>
 
-  </body>
+        <div class="skill-category">
+          <h4><i class="fas fa-laptop-code"></i> Programming</h4>
+          <div class="skill-list">
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">MATLAB</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h4><i class="fas fa-tools"></i> Tools & Platforms</h4>
+          <div class="skill-list">
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">Linux</span>
+            <span class="skill-tag">Apache2</span>
+            <span class="skill-tag">Raspberry Pi</span>
+            <span class="skill-tag">VS Code</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2025 Jawad Rizwan. All rights reserved.</p>
+        <p>Aerospace Engineering Student | Toronto Metropolitan University</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', () => {
+      menuToggle.classList.toggle('active');
+      navLinks.classList.toggle('active');
+    });
+
+    // Close menu when clicking a link
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        menuToggle.classList.remove('active');
+        navLinks.classList.remove('active');
+      });
+    });
+  </script>
+</body>
 </html>
